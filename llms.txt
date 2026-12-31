@@ -1,0 +1,6 @@
+# 퍼블로그 AI 간편주문
+
+> 고객의 AI가 퍼블로그 상품을 편집해 장바구니에 담을 때 지키는 규칙 v3.5
+
+- [설정 안내와 규칙 전문](https://raw.githubusercontent.com/publoggit/publog-ai-order/main/README.md)
+- [상품별 편집 방식](https://raw.githubusercontent.com/publoggit/publog-ai-order/main/products.md)
